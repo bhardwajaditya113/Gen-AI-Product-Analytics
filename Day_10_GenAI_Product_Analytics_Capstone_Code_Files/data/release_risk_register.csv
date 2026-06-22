@@ -1,0 +1,6 @@
+risk_id,risk,severity,likelihood,owner,mitigation
+R1,Unsafe automation of refund or certificate decisions,5,3,Program Mentor,Human review gate for policy-changing actions
+R2,Hallucinated policy citation,4,3,Content Lead,RAG-only answer mode with citation check
+R3,High cost from long prompts,3,4,AI Engineer,"Prompt budget, caching, retrieval top-k tuning"
+R4,Low trust due to missing logs,4,2,Product Manager,"Trace every request, tool call, and decision"
+R5,Biased intervention suggestions,5,2,Responsible AI Reviewer,Outcome monitoring by cohort and manual audits

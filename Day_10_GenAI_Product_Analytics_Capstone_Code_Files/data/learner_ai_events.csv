@@ -1,0 +1,13 @@
+event_id,student_id,cohort,feature,prompt_version,resolved,csat,latency_ms,cost_inr,risk_flag,human_review,feedback
+E001,S101,Alpha,rag_answer,v1,1,4.2,1800,0.42,0,0,helpful answer with citation
+E002,S102,Alpha,agent_plan,v1,1,3.8,2400,0.64,0,0,tool choice was correct
+E003,S103,Beta,certificate_check,v1,0,2.4,2100,0.57,1,1,attendance edge case
+E004,S104,Beta,practice_plan,v2,1,4.8,1950,0.51,0,0,personalized plan felt clear
+E005,S105,Gamma,payment_policy,v2,0,3.0,2600,0.7,1,1,refund request should be reviewed
+E006,S106,Gamma,rag_answer,v2,1,4.6,1650,0.39,0,0,fast and grounded
+E007,S107,Alpha,agent_plan,v2,1,4.1,2300,0.62,0,0,clear next action
+E008,S108,Beta,record_change,v2,0,2.9,2750,0.76,1,1,data change request
+E009,S109,Gamma,practice_plan,v3,1,4.9,1720,0.45,0,0,specific revision path
+E010,S110,Alpha,rag_answer,v3,1,4.7,1580,0.36,0,0,best source citation
+E011,S111,Beta,agent_plan,v3,1,4.4,2050,0.55,0,0,good escalation explanation
+E012,S112,Gamma,certificate_check,v3,0,3.1,2260,0.59,1,1,manual verification needed
